@@ -1,0 +1,13 @@
+{
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "title": "My Christmas delivery arrived... Please don't return us! #shorts",
+  "text": "My Christmas delivery arrived... 📦🐶 Please don't return us!\n\nAI-generated comedy about a Cavalier puppy named Noodle.",
+  "hashtags": ["#cavalier", "#christmaspuppy", "#pleasedontreturnus"],
+  "appendProfileLinks": false,
+  "rightsConfirmed": true,
+  "order": 1,
+  "gapMinutes": 30,
+  "instagram": { "textOverride": null },
+  "youtube": { "textOverride": null, "tags": ["cavalier king charles spaniel", "puppy", "christmas", "AI comedy"], "audience": "general", "category": "23", "language": "en" }
+}
